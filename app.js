@@ -1,5 +1,6 @@
 var {faker} = require('@faker-js/faker')
 
+console.log("demo")
 // import mysql package
 var mysql = require('mysql2');
 
